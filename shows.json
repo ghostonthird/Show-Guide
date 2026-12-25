@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T12:56:45.767Z",
-  "count": 1218,
+  "lastUpdated": "2026-12-25T12:48:27.144Z",
+  "count": 1222,
   "shows": [
     {
       "name": "Bcb5l and Friends",
@@ -32,6 +32,17 @@
       "state": "NC",
       "ticketUrl": "https://www.etix.com/ticket/p/62074404/queer-country-roots-night-waceliajohanna-wackergoldfish-yearbookblue-country-line-dance-asheville-grey-eagle-music-hall-special-events?partner_id=100",
       "source": "grey-eagle-avl",
+      "genre": null,
+      "price": null
+    },
+    {
+      "name": "Broadmace Longsword with Desiderium and SALÒ Electrical Systems",
+      "date": "2001-01-03",
+      "venue": "Local 506",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/34550605/broadmace-longsword-with-desiderium-and-sal%C3%B2-electrical-systems-chapel-hill-local-506?partner_id=100",
+      "source": "local-506",
       "genre": null,
       "price": null
     },
@@ -2203,18 +2214,6 @@
       "price": null
     },
     {
-      "name": "North Carolina Chinese Lantern Festival",
-      "date": "2026-12-24",
-      "time": "18:00",
-      "venue": "Koka Booth Amphitheatre",
-      "city": "Cary",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/north-carolina-chinese-lantern-festival-tickets/cary-north-carolina-koka-booth-amphitheatre-2026-12-24-6-pm/music-festival/18609509",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Christmas Night Metal Show",
       "date": "2026-12-25",
       "time": "19:00:00",
@@ -2225,18 +2224,6 @@
       "source": "ticketmaster",
       "genre": "Metal",
       "price": "$15+"
-    },
-    {
-      "name": "Meadowlark's Winter Walk of Lights",
-      "date": "2026-12-25",
-      "time": "03:30",
-      "venue": "Meadowlark Botanical Gardens",
-      "city": "Vienna",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/meadowlark-s-winter-walk-of-lights-tickets/vienna-virginia-meadowlark-botanical-gardens-2026-12-25-3-30-am/concert/18852354",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
     },
     {
       "name": "Dueling Pianos (Ages 21 & Over)",
@@ -3176,11 +3163,11 @@
     {
       "name": "Big Something",
       "date": "2027-01-01",
-      "time": "20:30",
+      "time": "20:00",
       "venue": "Lincoln Theatre Raleigh",
       "city": "Raleigh",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/big-something-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-01-01-8-30-pm/concert/18842210",
+      "ticketUrl": "https://seatgeek.com/big-something-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-01-01-8-pm/concert/18842210",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -4045,8 +4032,8 @@
       "city": "Alexandria",
       "state": "VA",
       "ticketUrl": "https://www.ticketmaster.com/eva-cassidy-tribute-concert-alexandria-virginia-01-11-2027/event/15006569E886CB67",
-      "source": "ticketmaster, seatgeek",
-      "genre": "concert",
+      "source": "ticketmaster",
+      "genre": null,
       "price": null
     },
     {
@@ -6176,11 +6163,11 @@
     {
       "name": "Corduroy Cadets",
       "date": "2027-01-28",
-      "time": "19:00",
+      "time": "12:00",
       "venue": "Revival - Asheville",
       "city": "Asheville",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/corduroy-cadets-tickets/asheville-north-carolina-revival-asheville-2027-01-28-7-pm/concert/18835424",
+      "ticketUrl": "https://seatgeek.com/corduroy-cadets-tickets/asheville-north-carolina-revival-asheville-2027-01-28-12-pm/concert/18984866",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -9001,6 +8988,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/adelitas-way-tickets/richmond-virginia-canal-club-richmond-2027-02-11-7-pm/concert/18599037",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Johnnyswim",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Carolina Theatre - Durham",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-11-8-pm/concert/18859824",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -12330,6 +12329,18 @@
       "price": null
     },
     {
+      "name": "Sunsquabi",
+      "date": "2027-03-07",
+      "time": "20:00",
+      "venue": "The Broadberry - Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/sunsquabi-tickets/richmond-virginia-the-broadberry-richmond-2027-03-07-8-pm/concert/19125630",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Rev3rent",
       "date": "2027-03-07",
       "time": "19:00",
@@ -13662,6 +13673,18 @@
       "price": null
     },
     {
+      "name": "Sam Bush",
+      "date": "2027-03-18",
+      "time": "20:00",
+      "venue": "The Broadberry - Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/sam-bush-tickets/richmond-virginia-the-broadberry-richmond-2027-03-18-8-pm/concert/19125629",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Rose City Band",
       "date": "2027-03-18",
       "time": "20:00",
@@ -14262,30 +14285,6 @@
       "price": null
     },
     {
-      "name": "Adam Ezra Group",
-      "date": "2027-03-21",
-      "time": "19:15",
-      "venue": "The Beacon Theatre Hopewell",
-      "city": "Hopewell",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/adam-ezra-tickets/hopewell-virginia-the-beacon-theatre-hopewell-2027-03-21-7-15-pm/concert/19064319",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Sonic Live In Concert: Sonic Live in Concert",
-      "date": "2027-03-21",
-      "time": "19:30",
-      "venue": "Carpenter Theatre at Dominion Energy Center",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/sonic-live-in-concert-tickets/richmond-virginia-carpenter-theatre-at-dominion-energy-center-2027-03-21-7-30-pm/concert/18802994",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Capstan with Fire From the Gods and Midwinter",
       "date": "2027-03-21",
       "time": "19:00",
@@ -14413,6 +14412,54 @@
       "city": "Asheville",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/interpol-tickets/asheville-north-carolina-thomas-wolfe-auditorium-at-harrah-s-cherokee-center-2027-03-23-8-pm/concert/18710348",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "The Outlaws",
+      "date": "2027-03-24",
+      "time": "19:00:00",
+      "venue": "Tally Ho Theater",
+      "city": "Leesburg",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/the-outlaws-leesburg-virginia-03-24-2027/event/01006550ECA9917D",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Cigarettes @ Sunset: Night 2!",
+      "date": "2027-03-24",
+      "time": "20:00:00",
+      "venue": "Neighborhood Theatre Main Room",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketmaster.com/cigarettes-sunset-night-2-charlotte-north-carolina-03-24-2027/event/2D006563D0AF1D1E",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Uriah Heep",
+      "date": "2027-03-24",
+      "time": "20:00:00",
+      "venue": "The Fillmore Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketmaster.com/uriah-heep-charlotte-north-carolina-03-24-2027/event/2D00656B948A8555",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Extermination Dismemberment and Organectomy",
+      "date": "2027-03-24",
+      "time": "19:00",
+      "venue": "Eulogy - Asheville",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/extermination-dismemberment-tickets/asheville-north-carolina-eulogy-asheville-2027-03-24-7-pm/concert/19013129",
       "source": "seatgeek",
       "genre": "concert",
       "price": null

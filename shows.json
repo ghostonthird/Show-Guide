@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:48:27.144Z",
-  "count": 1222,
+  "lastUpdated": "2026-12-26T12:04:54.282Z",
+  "count": 1225,
   "shows": [
     {
       "name": "Bcb5l and Friends",
@@ -2060,17 +2060,6 @@
       "price": null
     },
     {
-      "name": "Christmas Potluck",
-      "date": "2001-12-25",
-      "venue": "Local 506",
-      "city": "Chapel Hill",
-      "state": "NC",
-      "ticketUrl": "https://local506.com/event/christmas-potluck/",
-      "source": "local-506",
-      "genre": null,
-      "price": null
-    },
-    {
       "name": "The Totally Awesome 80s Burlesque Show",
       "date": "2001-12-26",
       "venue": "The Grey Eagle",
@@ -2214,18 +2203,6 @@
       "price": null
     },
     {
-      "name": "Christmas Night Metal Show",
-      "date": "2026-12-25",
-      "time": "19:00:00",
-      "venue": "The Premier",
-      "city": "Hickory",
-      "state": "NC",
-      "ticketUrl": "https://www.ticketweb.com/event/christmas-night-metal-show-the-premier-tickets/15061033",
-      "source": "ticketmaster",
-      "genre": "Metal",
-      "price": "$15+"
-    },
-    {
       "name": "Dueling Pianos (Ages 21 & Over)",
       "date": "2026-12-26",
       "time": "16:00:00",
@@ -2293,18 +2270,6 @@
       "city": "Midlothian",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/legacy-band-tickets/midlothian-virginia-uptown-alley-richmond-2026-12-26-9-pm/concert/18787046",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Meadowlark's Winter Walk of Lights",
-      "date": "2026-12-26",
-      "time": "03:30",
-      "venue": "Meadowlark Botanical Gardens",
-      "city": "Vienna",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/meadowlark-s-winter-walk-of-lights-tickets/vienna-virginia-meadowlark-botanical-gardens-2026-12-26-3-30-am/concert/18852360",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -4032,8 +3997,8 @@
       "city": "Alexandria",
       "state": "VA",
       "ticketUrl": "https://www.ticketmaster.com/eva-cassidy-tribute-concert-alexandria-virginia-01-11-2027/event/15006569E886CB67",
-      "source": "ticketmaster",
-      "genre": null,
+      "source": "ticketmaster, seatgeek",
+      "genre": "concert",
       "price": null
     },
     {
@@ -4409,18 +4374,6 @@
       "price": null
     },
     {
-      "name": "Rattle and Hum",
-      "date": "2027-01-15",
-      "time": "20:00",
-      "venue": "Visulite Theatre",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/rattle-and-hum-u2-tribute-tickets/charlotte-north-carolina-visulite-theatre-2027-01-15-8-pm/concert/19109450",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Ninajirachi with MGNA CRRRTA and iKeda",
       "date": "2027-01-15",
       "time": "20:00",
@@ -4428,6 +4381,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/ninajirachi-tickets/charlotte-north-carolina-the-fillmore-charlotte-2027-01-15-8-pm/concert/18609062",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Rattle and Hum",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "venue": "Visulite Theatre",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/rattle-and-hum-u2-tribute-tickets/charlotte-north-carolina-visulite-theatre-2027-01-15-8-pm/concert/19109450",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5705,18 +5670,6 @@
       "price": null
     },
     {
-      "name": "DOMINA (18+)",
-      "date": "2027-01-23",
-      "time": "22:00",
-      "venue": "Blackbox Theater - Charlotte",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/domina-tickets/charlotte-north-carolina-blackbox-theater-charlotte-2027-01-23-10-pm/concert/19007277",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Spag Heddy (21+)",
       "date": "2027-01-23",
       "time": "22:00",
@@ -5724,6 +5677,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/spag-heddy-tickets/charlotte-north-carolina-the-rabbit-hole-2027-01-23-10-pm/concert/18999212",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "DOMINA (18+)",
+      "date": "2027-01-23",
+      "time": "22:00",
+      "venue": "Blackbox Theater - Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/domina-tickets/charlotte-north-carolina-blackbox-theater-charlotte-2027-01-23-10-pm/concert/19007277",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -7649,18 +7614,6 @@
       "price": null
     },
     {
-      "name": "Snocaps",
-      "date": "2027-02-04",
-      "time": "20:00",
-      "venue": "Cat's Cradle - Carrboro",
-      "city": "Carrboro",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/snocaps-tickets/carrboro-north-carolina-cat-s-cradle-carrboro-2027-02-04-8-pm/concert/18844946",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "American Aquarium",
       "date": "2027-02-04",
       "time": "20:00",
@@ -7668,6 +7621,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/american-aquarium-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-02-04-8-pm/concert/18842208",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Snocaps",
+      "date": "2027-02-04",
+      "time": "20:00",
+      "venue": "Cat's Cradle - Carrboro",
+      "city": "Carrboro",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/snocaps-tickets/carrboro-north-carolina-cat-s-cradle-carrboro-2027-02-04-8-pm/concert/18844946",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8993,18 +8958,6 @@
       "price": null
     },
     {
-      "name": "Johnnyswim",
-      "date": "2027-02-11",
-      "time": "20:00",
-      "venue": "Carolina Theatre - Durham",
-      "city": "Durham",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-11-8-pm/concert/18859824",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Kameron Marlowe",
       "date": "2027-02-11",
       "time": "20:00",
@@ -9012,6 +8965,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-11-8-pm/concert/18692083",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Johnnyswim",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Carolina Theatre - Durham",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-11-8-pm/concert/18859824",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -12893,6 +12858,18 @@
       "price": null
     },
     {
+      "name": "Casey Clark & Friends",
+      "date": "2027-03-12",
+      "time": "19:00:00",
+      "venue": "The Premier",
+      "city": "Hickory",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketweb.com/event/casey-clark-friends-the-premier-tickets/15141413",
+      "source": "ticketmaster",
+      "genre": "Country",
+      "price": "$26+"
+    },
+    {
       "name": "PineCone Presents: Dervish",
       "date": "2027-03-12",
       "time": "19:30:00",
@@ -14463,6 +14440,66 @@
       "source": "seatgeek",
       "genre": "concert",
       "price": null
+    },
+    {
+      "name": "Metal Church/ Armored Saint: The Metal Saint Tour",
+      "date": "2027-03-25",
+      "time": "18:00:00",
+      "venue": "Tally Ho Theater",
+      "city": "Leesburg",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/metal-church-armored-saint-the-metal-leesburg-virginia-03-25-2027/event/01006535B198E52D",
+      "source": "ticketmaster",
+      "genre": "Metal",
+      "price": null
+    },
+    {
+      "name": "EASTER PARADE - 7PM - CLASSIC MOVIE NIGHTS!",
+      "date": "2027-03-25",
+      "time": "19:00:00",
+      "venue": "American Theatre",
+      "city": "Hampton",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/easter-parade-7pm-classic-movie-nights-hampton-virginia-03-25-2027/event/01006547C338296A",
+      "source": "ticketmaster",
+      "genre": "Music",
+      "price": null
+    },
+    {
+      "name": "Robert Jon & the Wreck",
+      "date": "2027-03-25",
+      "time": "19:30:00",
+      "venue": "Birchmere",
+      "city": "Alexandria",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/robert-jon-the-wreck-alexandria-virginia-03-25-2027/event/1500652AE88B547A",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Superchunk",
+      "date": "2027-03-25",
+      "time": "20:00:00",
+      "venue": "The Southern Café & Music Hall",
+      "city": "Charlottesville",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/superchunk-charlottesville-virginia-03-25-2027/event/0100656DF17168B2",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Smells Like Nirvana & Chevron Kick - 90's Rock Night",
+      "date": "2027-03-25",
+      "time": "19:00:00",
+      "venue": "The Premier",
+      "city": "Hickory",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketweb.com/event/smells-like-nirvana-chevron-the-premier-tickets/15106823",
+      "source": "ticketmaster",
+      "genre": "Alternative",
+      "price": "$22+"
     }
   ]
 }

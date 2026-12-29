@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T15:01:50.249Z",
-  "count": 1241,
+  "lastUpdated": "2026-12-29T14:10:35.450Z",
+  "count": 1246,
   "shows": [
     {
       "name": "Bcb5l and Friends",
@@ -142,6 +142,17 @@
       "state": "NC",
       "ticketUrl": "https://www.etix.com/ticket/p/34410197/golden-folk-sessions-asheville-grey-eagle-music-hall?partner_id=100",
       "source": "grey-eagle-avl",
+      "genre": null,
+      "price": null
+    },
+    {
+      "name": "Western Carolina Writers Presents: Songwriters-In-The-Round",
+      "date": "2001-01-13",
+      "venue": "The Orange Peel",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/62939233/western-carolina-writers-presentssongwritersintheround-asheville-pulp?cobrand=1161&partner_id=100",
+      "source": "orange-peel-avl",
       "genre": null,
       "price": null
     },
@@ -619,6 +630,17 @@
       "price": null
     },
     {
+      "name": "The Cheeksters",
+      "date": "2001-01-31",
+      "venue": "The Orange Peel",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/79392847/the-cheeksters-asheville-pulp?cobrand=1161&partner_id=100",
+      "source": "orange-peel-avl",
+      "genre": null,
+      "price": null
+    },
+    {
       "name": "Songwriter Round with Pierce Edens, Laura Blackley, and Dave Desmelik",
       "date": "2001-01-31",
       "venue": "The Grey Eagle",
@@ -680,6 +702,17 @@
       "city": "Asheville",
       "state": "NC",
       "ticketUrl": "https://www.etix.com/ticket/p/37448480/mersiv-nostalgia-tour-asheville-the-orange-peel?cobrand=1161&partner_id=100",
+      "source": "orange-peel-avl",
+      "genre": null,
+      "price": null
+    },
+    {
+      "name": "Blind Date Live",
+      "date": "2001-02-05",
+      "venue": "The Orange Peel",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/74157795/blind-date-live-asheville-the-orange-peel?cobrand=1161&partner_id=100",
       "source": "orange-peel-avl",
       "genre": null,
       "price": null
@@ -868,6 +901,17 @@
       "state": "NC",
       "ticketUrl": "https://www.etix.com/ticket/p/46136292/disciple-of-the-garden-tribute-to-chris-cornellsoundgardenaudioslave-raleigh-lincoln-theatre?partner_id=100",
       "source": "lincoln-theatre-raleigh",
+      "genre": null,
+      "price": null
+    },
+    {
+      "name": "The Vagina Monologues: An Evening of Laughter, Empowerment & Purpose",
+      "date": "2001-02-19",
+      "venue": "The Orange Peel",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/45711526/the-vagina-monologuesan-evening-of-laughterempowerment-purpose-asheville-the-orange-peel?cobrand=1161&partner_id=100",
+      "source": "orange-peel-avl",
       "genre": null,
       "price": null
     },
@@ -2071,17 +2115,6 @@
       "price": null
     },
     {
-      "name": "Tom Fenton & The Rhythmic Revolution + Fake ID",
-      "date": "2001-12-28",
-      "venue": "The Grey Eagle",
-      "city": "Asheville",
-      "state": "NC",
-      "ticketUrl": "https://www.etix.com/ticket/p/94270408/tom-fenton-the-rhythmic-revolution-fake-id-asheville-grey-eagle-music-hall-special-events?partner_id=100",
-      "source": "grey-eagle-avl",
-      "genre": null,
-      "price": null
-    },
-    {
       "name": "Stevie Tombstone, Dylan Walshe, and Jade Moore",
       "date": "2001-12-29",
       "venue": "The Grey Eagle",
@@ -2192,42 +2225,6 @@
       "price": null
     },
     {
-      "name": "Christmas Jubilee",
-      "date": "2026-12-28",
-      "time": "12:45",
-      "venue": "The Rudy Theatre",
-      "city": "Selma",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/christmas-jubilee-tickets/selma-north-carolina-the-rudy-theatre-2026-12-28-12-45-pm/concert/18055103",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "North Carolina Chinese Lantern Festival",
-      "date": "2026-12-28",
-      "time": "16:30",
-      "venue": "Koka Booth Amphitheatre",
-      "city": "Cary",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/north-carolina-chinese-lantern-festival-tickets/cary-north-carolina-koka-booth-amphitheatre-2026-12-28-4-30-pm/music-festival/18609446",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Find Your Muse Open Mic",
-      "date": "2026-12-28",
-      "time": "19:30",
-      "venue": "The Evening Muse",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/find-your-muse-open-mic-tickets/charlotte-north-carolina-the-evening-muse-2026-12-28-7-30-pm/concert/18813232",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Godsmack",
       "date": "2026-12-29",
       "time": "19:30:00",
@@ -2249,18 +2246,6 @@
       "ticketUrl": "https://travel.ticketmaster.com/en-US/event/181929968/pf?_uid=01e06df2-8b31-4246-b25c-04d738f89509&utm_source=Caesars_TM&utm_medium=TM_ADP_Godsmack1229",
       "source": "ticketmaster",
       "genre": "Rock",
-      "price": null
-    },
-    {
-      "name": "Meadowlark's Winter Walk of Lights",
-      "date": "2026-12-29",
-      "time": "03:30",
-      "venue": "Meadowlark Botanical Gardens",
-      "city": "Vienna",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/meadowlark-s-winter-walk-of-lights-tickets/vienna-virginia-meadowlark-botanical-gardens-2026-12-29-3-30-am/concert/18852361",
-      "source": "seatgeek",
-      "genre": "concert",
       "price": null
     },
     {
@@ -4063,18 +4048,6 @@
       "price": null
     },
     {
-      "name": "Preacher Stone",
-      "date": "2027-01-15",
-      "time": "19:00:00",
-      "venue": "The Premier",
-      "city": "Hickory",
-      "state": "NC",
-      "ticketUrl": "https://www.ticketweb.com/event/preacher-stone-the-premier-tickets/14340634",
-      "source": "ticketmaster",
-      "genre": "Rock",
-      "price": "$21+"
-    },
-    {
       "name": "Sons of Cream",
       "date": "2027-01-15",
       "time": "20:00:00",
@@ -4310,7 +4283,7 @@
       "city": "Alexandria",
       "state": "VA",
       "ticketUrl": "https://www.ticketmaster.com/pieces-of-a-dream-alexandria-virginia-01-16-2027/event/15006503C07294EC",
-      "source": "ticketmaster",
+      "source": "ticketmaster, seatgeek",
       "genre": "Jazz",
       "price": null
     },
@@ -4442,6 +4415,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/butcher-brown-tickets/richmond-virginia-carpenter-theatre-at-dominion-energy-center-2027-01-16-8-pm/concert/18605284",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Heather Mae",
+      "date": "2027-01-16",
+      "time": "14:00",
+      "venue": "Jammin Java",
+      "city": "Vienna",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/heather-mae-tickets/vienna-virginia-jammin-java-2027-01-16-2-pm/concert/19014797",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5095,6 +5080,18 @@
       "price": null
     },
     {
+      "name": "Country Nite",
+      "date": "2027-01-22",
+      "time": "20:00",
+      "venue": "Kings - CIL - Raleigh",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/country-nite-tickets/raleigh-north-carolina-kings-6-2027-01-22-8-pm/concert/19130558",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Lavern",
       "date": "2027-01-22",
       "time": "22:00",
@@ -5102,18 +5099,6 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/lavern-tickets/raleigh-north-carolina-aura-lounge-and-nightclub-raleigh-2027-01-22-10-pm/concert/18859756",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Tribute to Journey",
-      "date": "2027-01-22",
-      "time": "19:00",
-      "venue": "Newton Performing Arts Center",
-      "city": "Newton",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/a-tribute-to-journey-tickets/newton-north-carolina-newton-performing-arts-center-2027-01-22-7-pm/concert/18835717",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6703,6 +6688,18 @@
       "price": null
     },
     {
+      "name": "Riot Ten",
+      "date": "2027-01-30",
+      "time": "21:00",
+      "venue": "Peabody's Nightclub",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/riot-ten-tickets/virginia-beach-virginia-peabody-s-nightclub-2027-01-30-9-pm/concert/19127556",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Charlie Starr",
       "date": "2027-01-30",
       "time": "20:00",
@@ -6814,7 +6811,7 @@
       "name": "Cameron Winter",
       "date": "2027-01-30",
       "time": "19:00",
-      "venue": "The Carolina Theatre",
+      "venue": "The Carolina Theatre - Charlotte",
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/cameron-winter-tickets/charlotte-north-carolina-the-carolina-theatre-2-2027-01-30-7-pm/concert/18835051",
@@ -8215,6 +8212,18 @@
       "price": null
     },
     {
+      "name": "Electric Feels: Indie Rock + Electronic Dance Party - Ages 18+",
+      "date": "2027-02-06",
+      "time": "21:30:00",
+      "venue": "The Norva",
+      "city": "Norfolk",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtQ7",
+      "source": "ticketmaster",
+      "genre": "Other",
+      "price": null
+    },
+    {
       "name": "Kid Hop Hooray!",
       "date": "2027-02-06",
       "time": "10:00:00",
@@ -8522,6 +8531,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/alexandra-kay-tickets/charlotte-north-carolina-the-fillmore-charlotte-2027-02-06-8-pm/concert/18727528",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Penelope Road with Arts Fishing Club",
+      "date": "2027-02-06",
+      "time": "20:00",
+      "venue": "Neighborhood Theatre Tap Room",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/penelope-road-tickets/charlotte-north-carolina-neighborhood-theatre-side-room-2027-02-06-8-pm/concert/18727387",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8875,18 +8896,6 @@
       "price": null
     },
     {
-      "name": "Kameron Marlowe",
-      "date": "2027-02-11",
-      "time": "20:00",
-      "venue": "The Ritz - Raleigh",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-11-8-pm/concert/18692083",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Johnnyswim",
       "date": "2027-02-11",
       "time": "20:00",
@@ -8894,6 +8903,18 @@
       "city": "Durham",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-11-8-pm/concert/18859824",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Kameron Marlowe",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "The Ritz - Raleigh",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-11-8-pm/concert/18692083",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -9146,6 +9167,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-12-7-pm/concert/18672398",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Nathan Chester",
+      "date": "2027-02-12",
+      "time": "19:00",
+      "venue": "Garner Performing Arts Center",
+      "city": "Garner",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/nathan-chester-tickets/garner-north-carolina-garner-performing-arts-center-2027-02-12-7-pm/concert/18852103",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11596,6 +11629,18 @@
       "ticketUrl": "https://seatgeek.com/thao-of-the-get-down-stay-down-tickets/asheville-north-carolina-the-grey-eagle-2027-03-01-8-pm/concert/18804093",
       "source": "seatgeek",
       "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Mya w/ Janine",
+      "date": "2027-03-02",
+      "time": "19:30:00",
+      "venue": "The Norva",
+      "city": "Norfolk",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAANP9",
+      "source": "ticketmaster",
+      "genre": "Other",
       "price": null
     },
     {
@@ -14609,6 +14654,18 @@
       "source": "ticketmaster",
       "genre": "Folk",
       "price": null
+    },
+    {
+      "name": "Preacher Stone",
+      "date": "2027-03-27",
+      "time": "19:00:00",
+      "venue": "The Premier",
+      "city": "Hickory",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketweb.com/event/preacher-stone-the-premier-tickets/14340634",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": "$21+"
     },
     {
       "name": "Dylan Gossett - The Ramblin' Tour 2027",

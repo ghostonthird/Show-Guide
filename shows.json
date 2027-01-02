@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2027-01-01T14:07:48.077Z",
+  "lastUpdated": "2027-01-02T12:46:53.838Z",
   "count": 1242,
   "shows": [
-    {
-      "name": "Bcb5l and Friends",
-      "date": "2001-01-01",
-      "venue": "Local 506",
-      "city": "Chapel Hill",
-      "state": "NC",
-      "ticketUrl": "https://local506.com/event/bcb5l-and-friends/",
-      "source": "local-506",
-      "genre": null,
-      "price": null
-    },
     {
       "name": "Preme Hardy with Aim Doe, K!ll Pino,BroA$taR, Tooda, Spac3man, Lunasickk, K$ino, and Saint Pablo Jay",
       "date": "2001-01-02",
@@ -32,6 +21,17 @@
       "state": "NC",
       "ticketUrl": "https://www.etix.com/ticket/p/62074404/queer-country-roots-night-waceliajohanna-wackergoldfish-yearbookblue-country-line-dance-asheville-grey-eagle-music-hall-special-events?partner_id=100",
       "source": "grey-eagle-avl",
+      "genre": null,
+      "price": null
+    },
+    {
+      "name": "Big Something Series",
+      "date": "2001-01-02",
+      "venue": "Lincoln Theatre",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://www.etix.com/ticket/p/30490178/big-something-wjacoozy-raleigh-lincoln-theatre?partner_id=100",
+      "source": "lincoln-theatre-raleigh",
       "genre": null,
       "price": null
     },
@@ -2192,149 +2192,6 @@
       "price": null
     },
     {
-      "name": "Big Something Series",
-      "date": "2027-01-01",
-      "venue": "Lincoln Theatre",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://www.etix.com/ticket/p/30048171/big-something-wwolph-raleigh-lincoln-theatre?partner_id=100",
-      "source": "lincoln-theatre-raleigh",
-      "genre": null,
-      "price": null
-    },
-    {
-      "name": "Invisible Touch: A Tribute to Phil Collins & Genesis",
-      "date": "2027-01-01",
-      "time": "19:00:00",
-      "venue": "Tally Ho Theater",
-      "city": "Leesburg",
-      "state": "VA",
-      "ticketUrl": "https://www.ticketweb.com/event/invisible-touch-a-tribute-to-tally-ho-theater-tickets/14391144",
-      "source": "ticketmaster",
-      "genre": "Rock",
-      "price": "$22+"
-    },
-    {
-      "name": "Vaden Cox & Friends with Eric Heinsohn",
-      "date": "2027-01-01",
-      "time": "19:30:00",
-      "venue": "The Southern Café & Music Hall",
-      "city": "Charlottesville",
-      "state": "VA",
-      "ticketUrl": "https://www.ticketmaster.com/vaden-cox-friends-with-eric-heinsohn-charlottesville-virginia-01-01-2027/event/01006564DFA3DF0F",
-      "source": "ticketmaster",
-      "genre": "Blues",
-      "price": null
-    },
-    {
-      "name": "Last Fair Deal: New Year's Day Night 2 w/ The Dirty Grass Players",
-      "date": "2027-01-01",
-      "time": "20:00:00",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "state": "VA",
-      "ticketUrl": "https://www.ticketmaster.com/last-fair-deal-new-years-day-virginia-beach-virginia-01-01-2027/event/0100652BAFB71F7B",
-      "source": "ticketmaster",
-      "genre": "Rock",
-      "price": null
-    },
-    {
-      "name": "Congress the Band",
-      "date": "2027-01-01",
-      "time": "18:30:00",
-      "venue": "The Ritz",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://www.ticketmaster.com/congress-the-band-raleigh-north-carolina-01-01-2027/event/2D006562D7E1DB81",
-      "source": "ticketmaster, seatgeek",
-      "genre": "Rock",
-      "price": null
-    },
-    {
-      "name": "Big Something with Wolph - Friday",
-      "date": "2027-01-01",
-      "time": "20:30:00",
-      "venue": "Lincoln Theatre-NC",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_8F",
-      "source": "ticketmaster",
-      "genre": "Alternative",
-      "price": null
-    },
-    {
-      "name": "Last Fair Deal - New Years Day Night 2",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/last-fair-deal-tickets/virginia-beach-virginia-elevation-27-2027-01-01-8-pm/concert/18781491",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "North Carolina Chinese Lantern Festival",
-      "date": "2027-01-01",
-      "time": "16:30",
-      "venue": "Koka Booth Amphitheatre",
-      "city": "Cary",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/north-carolina-chinese-lantern-festival-tickets/cary-north-carolina-koka-booth-amphitheatre-2027-01-01-4-30-pm/music-festival/18609455",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Big Something",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "venue": "Lincoln Theatre Raleigh",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/big-something-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-01-01-8-pm/concert/18842210",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Dr. Bacon",
-      "date": "2027-01-01",
-      "time": "23:00",
-      "venue": "The Pour House Music Hall",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/dr-bacon-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-01-01-11-pm/concert/19075459",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Cosmic Charlie",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "venue": "Visulite Theatre",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/cosmic-charlie-tickets/charlotte-north-carolina-visulite-theatre-2027-01-01-8-pm/concert/18891914",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "MOONLGHT",
-      "date": "2027-01-01",
-      "time": "21:00",
-      "venue": "Trio Charlotte",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/moonlght-tickets/charlotte-north-carolina-trio-charlotte-2027-01-01-9-pm/concert/18859133",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Strange Souls: The Doors Reimagined & LODI: Celebration of CCR!",
       "date": "2027-01-02",
       "time": "19:00:00",
@@ -2404,7 +2261,7 @@
       "ticketUrl": "https://www.ticketweb.com/event/yacht-rock-radio-live-the-premier-tickets/14371474",
       "source": "ticketmaster",
       "genre": "Rock",
-      "price": "$23+"
+      "price": "$29+"
     },
     {
       "name": "Congress the Band",
@@ -2428,18 +2285,6 @@
       "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AA73-M",
       "source": "ticketmaster",
       "genre": "Alternative",
-      "price": null
-    },
-    {
-      "name": "Meadowlark's Winter Walk of Lights",
-      "date": "2027-01-02",
-      "time": "03:30",
-      "venue": "Meadowlark Botanical Gardens",
-      "city": "Vienna",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/meadowlark-s-winter-walk-of-lights-tickets/vienna-virginia-meadowlark-botanical-gardens-2027-01-02-3-30-am/concert/18852363",
-      "source": "seatgeek",
-      "genre": "concert",
       "price": null
     },
     {
@@ -2719,6 +2564,18 @@
       "price": null
     },
     {
+      "name": "Tomato Tomato",
+      "date": "2027-01-08",
+      "time": "21:00",
+      "venue": "Coalition Theater",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/tomato-tomato-tickets/richmond-virginia-coalition-theater-2027-01-08-9-pm/concert/19143920",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Double Duran",
       "date": "2027-01-08",
       "time": "20:00",
@@ -2803,18 +2660,6 @@
       "price": null
     },
     {
-      "name": "The Cleverlys",
-      "date": "2027-01-08",
-      "time": "20:00",
-      "venue": "Don Gibson Theatre",
-      "city": "Shelby",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/the-cleverlys-tickets/shelby-north-carolina-don-gibson-theatre-2027-01-08-8-pm/concert/18935290",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Abbey Road Live",
       "date": "2027-01-08",
       "time": "20:00",
@@ -2822,6 +2667,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/abbey-road-live-tickets/charlotte-north-carolina-visulite-theatre-2027-01-08-8-pm/concert/19109452",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "The Cleverlys",
+      "date": "2027-01-08",
+      "time": "20:00",
+      "venue": "Don Gibson Theatre",
+      "city": "Shelby",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/the-cleverlys-tickets/shelby-north-carolina-don-gibson-theatre-2027-01-08-8-pm/concert/18935290",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -3019,18 +2876,6 @@
       "price": null
     },
     {
-      "name": "Life on Mars - David Bowie Tribute",
-      "date": "2027-01-09",
-      "time": "20:00",
-      "venue": "The Broadberry - Richmond",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/life-on-mars-tickets/richmond-virginia-the-broadberry-richmond-2027-01-09-8-pm/concert/18863851",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Caligula Blushed",
       "date": "2027-01-09",
       "time": "20:00",
@@ -3038,6 +2883,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/caligula-blushed-tickets/richmond-virginia-the-tin-pan-2027-01-09-8-pm/concert/19129174",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Life on Mars - David Bowie Tribute",
+      "date": "2027-01-09",
+      "time": "20:00",
+      "venue": "The Broadberry - Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/life-on-mars-tickets/richmond-virginia-the-broadberry-richmond-2027-01-09-8-pm/concert/18863851",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -3271,18 +3128,6 @@
       "price": null
     },
     {
-      "name": "Tesseract with Entheos",
-      "date": "2027-01-13",
-      "time": "20:00",
-      "venue": "The Underground at The Fillmore - Charlotte",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/tesseract-tickets/charlotte-north-carolina-the-underground-at-the-fillmore-charlotte-2027-01-13-8-pm/concert/18661781",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Cloak",
       "date": "2027-01-13",
       "time": "20:00",
@@ -3290,6 +3135,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/cloak-tickets/charlotte-north-carolina-the-milestone-club-2027-01-13-8-pm/concert/19093234",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Tesseract with Entheos",
+      "date": "2027-01-13",
+      "time": "20:00",
+      "venue": "The Underground at The Fillmore - Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/tesseract-tickets/charlotte-north-carolina-the-underground-at-the-fillmore-charlotte-2027-01-13-8-pm/concert/18661781",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -3331,18 +3188,6 @@
       "price": null
     },
     {
-      "name": "Michelle Collins",
-      "date": "2027-01-14",
-      "time": "19:30",
-      "venue": "Goodnights Comedy Club",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/michelle-collins-tickets/raleigh-north-carolina-goodnights-comedy-club-2027-01-14-7-30-pm/concert/18853071",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Freedy Johnston",
       "date": "2027-01-14",
       "time": "19:30",
@@ -3350,6 +3195,18 @@
       "city": "Durham",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/freedy-johnston-tickets/durham-north-carolina-the-pinhook-2027-01-14-7-30-pm/concert/19040911",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Michelle Collins",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "venue": "Goodnights Comedy Club",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/michelle-collins-tickets/raleigh-north-carolina-goodnights-comedy-club-2027-01-14-7-30-pm/concert/18853071",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -3799,6 +3656,18 @@
       "price": null
     },
     {
+      "name": "Butcher Brown with the Richmond Symphony",
+      "date": "2027-01-16",
+      "time": "20:00",
+      "venue": "Carpenter Theatre at Dominion Energy Center",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/butcher-brown-tickets/richmond-virginia-carpenter-theatre-at-dominion-energy-center-2027-01-16-8-pm/concert/18605284",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Skip Castro Band",
       "date": "2027-01-16",
       "time": "20:00",
@@ -3818,18 +3687,6 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/better-off-dead-a-tribute-to-the-grateful-dead-tickets/richmond-virginia-the-broadberry-richmond-2027-01-16-8-pm/concert/18782450",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Butcher Brown with the Richmond Symphony",
-      "date": "2027-01-16",
-      "time": "20:00",
-      "venue": "Carpenter Theatre at Dominion Energy Center",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/butcher-brown-tickets/richmond-virginia-carpenter-theatre-at-dominion-energy-center-2027-01-16-8-pm/concert/18605284",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -4651,18 +4508,6 @@
       "price": null
     },
     {
-      "name": "Adam Ezra Group",
-      "date": "2027-01-22",
-      "time": "19:30",
-      "venue": "The Evening Muse",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/adam-ezra-tickets/charlotte-north-carolina-the-evening-muse-2027-01-22-7-30-pm/concert/18759298",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Spank the 80s",
       "date": "2027-01-22",
       "time": "19:30",
@@ -4670,6 +4515,18 @@
       "city": "Cornelius",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/spank-the-80s-tickets/cornelius-north-carolina-cain-center-for-the-arts-2027-01-22-7-30-pm/concert/19079090",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Adam Ezra Group",
+      "date": "2027-01-22",
+      "time": "19:30",
+      "venue": "The Evening Muse",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/adam-ezra-tickets/charlotte-north-carolina-the-evening-muse-2027-01-22-7-30-pm/concert/18759298",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5083,18 +4940,6 @@
       "price": null
     },
     {
-      "name": "Spag Heddy (21+)",
-      "date": "2027-01-23",
-      "time": "22:00",
-      "venue": "The Rabbit Hole",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/spag-heddy-tickets/charlotte-north-carolina-the-rabbit-hole-2027-01-23-10-pm/concert/18999212",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "DOMINA (18+)",
       "date": "2027-01-23",
       "time": "22:00",
@@ -5102,6 +4947,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/domina-tickets/charlotte-north-carolina-blackbox-theater-charlotte-2027-01-23-10-pm/concert/19007277",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Spag Heddy (21+)",
+      "date": "2027-01-23",
+      "time": "22:00",
+      "venue": "The Rabbit Hole",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/spag-heddy-tickets/charlotte-north-carolina-the-rabbit-hole-2027-01-23-10-pm/concert/18999212",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5162,6 +5019,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/dar-williams-tickets/richmond-virginia-the-tin-pan-2027-01-24-7-pm/concert/19139238",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Night Hawk",
+      "date": "2027-01-24",
+      "time": "19:00",
+      "venue": "Gallery 5",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/night-hawk-tickets/richmond-virginia-gallery-5-2027-01-24-7-pm/concert/19142817",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5347,18 +5216,6 @@
       "price": null
     },
     {
-      "name": "glaive",
-      "date": "2027-01-27",
-      "time": "20:00",
-      "venue": "Banditos",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/glaive-tickets/richmond-virginia-banditos-2027-01-27-8-pm/concert/19134738",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Jeromes Dream",
       "date": "2027-01-27",
       "time": "20:00",
@@ -5366,6 +5223,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/jeromes-dream-tickets/richmond-virginia-capital-ale-house-2027-01-27-8-pm/concert/18899670",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "glaive",
+      "date": "2027-01-27",
+      "time": "20:00",
+      "venue": "Banditos",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/glaive-tickets/richmond-virginia-banditos-2027-01-27-8-pm/concert/19134738",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5514,18 +5383,6 @@
       "price": null
     },
     {
-      "name": "First Day Back",
-      "date": "2027-01-28",
-      "time": "20:00",
-      "venue": "The Broadberry - Richmond",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/first-day-back-tickets/richmond-virginia-the-broadberry-richmond-2027-01-28-8-pm/concert/18946289",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Frank Vignola",
       "date": "2027-01-28",
       "time": "20:00",
@@ -5533,6 +5390,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/frank-vignola-tickets/richmond-virginia-the-tin-pan-2027-01-28-8-pm/concert/19139295",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "First Day Back",
+      "date": "2027-01-28",
+      "time": "20:00",
+      "venue": "The Broadberry - Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/first-day-back-tickets/richmond-virginia-the-broadberry-richmond-2027-01-28-8-pm/concert/18946289",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5850,6 +5719,18 @@
       "price": null
     },
     {
+      "name": "Fade to Black - Metallica Tribute",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "venue": "Canal Club Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/fade-to-black-metallica-tribute-tickets/richmond-virginia-canal-club-richmond-2027-01-29-8-pm/concert/18781078",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Messer Chups with Nicky Diamonds",
       "date": "2027-01-29",
       "time": "20:00",
@@ -5869,18 +5750,6 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/bob-schneider-tickets/richmond-virginia-the-tin-pan-2027-01-29-8-pm/concert/18993457",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Fade to Black - Metallica Tribute",
-      "date": "2027-01-29",
-      "time": "20:00",
-      "venue": "Canal Club Richmond",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/fade-to-black-metallica-tribute-tickets/richmond-virginia-canal-club-richmond-2027-01-29-8-pm/concert/18781078",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5934,18 +5803,6 @@
       "price": null
     },
     {
-      "name": "Emo Night Brooklyn (18+)",
-      "date": "2027-01-29",
-      "time": "20:00",
-      "venue": "Chapel of Bones",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/emo-night-tickets/raleigh-north-carolina-chapel-of-bones-2027-01-29-8-pm/concert/19140665",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Daniel Donato",
       "date": "2027-01-29",
       "time": "20:00",
@@ -5953,6 +5810,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/daniel-donato-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-01-29-8-pm/concert/18842173",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Emo Night Brooklyn (18+)",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "venue": "Chapel of Bones",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/emo-night-tickets/raleigh-north-carolina-chapel-of-bones-2027-01-29-8-pm/concert/19140665",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -5994,18 +5863,6 @@
       "price": null
     },
     {
-      "name": "Corduroy Cadets with Wyatt Pike",
-      "date": "2027-01-29",
-      "time": "20:00",
-      "venue": "Neighborhood Theatre",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/corduroy-cadets-tickets/charlotte-north-carolina-neighborhood-theatre-2027-01-29-8-pm/concert/18756638",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Andrea Bocelli",
       "date": "2027-01-29",
       "time": "20:00",
@@ -6013,6 +5870,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/andrea-bocelli-tickets/charlotte-north-carolina-spectrum-center-charlotte-2027-01-29-8-pm/concert/18581438",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Corduroy Cadets with Wyatt Pike",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "venue": "Neighborhood Theatre",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/corduroy-cadets-tickets/charlotte-north-carolina-neighborhood-theatre-2027-01-29-8-pm/concert/18756638",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6294,18 +6163,6 @@
       "price": null
     },
     {
-      "name": "Fade to Black - Metallica Tribute",
-      "date": "2027-01-30",
-      "time": "20:00",
-      "venue": "The Vanguard Brewpub & Distillery",
-      "city": "Hampton",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/fade-to-black-metallica-tribute-tickets/hampton-virginia-the-vanguard-brewpub-distillery-2027-01-30-8-pm/concert/19131889",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "DJ Pauly D",
       "date": "2027-01-30",
       "time": "20:00",
@@ -6318,6 +6175,18 @@
       "price": null
     },
     {
+      "name": "Fade to Black - Metallica Tribute",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "The Vanguard Brewpub & Distillery",
+      "city": "Hampton",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/fade-to-black-metallica-tribute-tickets/hampton-virginia-the-vanguard-brewpub-distillery-2027-01-30-8-pm/concert/19131889",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Riot Ten",
       "date": "2027-01-30",
       "time": "21:00",
@@ -6325,18 +6194,6 @@
       "city": "Virginia Beach",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/riot-ten-tickets/virginia-beach-virginia-peabody-s-nightclub-2027-01-30-9-pm/concert/19127556",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Charlie Starr",
-      "date": "2027-01-30",
-      "time": "20:00",
-      "venue": "Harvester Performance Center",
-      "city": "Rocky Mount",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/charlie-starr-tickets/rocky-mount-virginia-harvester-performance-center-2027-01-30-8-pm/concert/18773505",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6366,6 +6223,18 @@
       "price": null
     },
     {
+      "name": "Charlie Starr",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Harvester Performance Center",
+      "city": "Rocky Mount",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/charlie-starr-tickets/rocky-mount-virginia-harvester-performance-center-2027-01-30-8-pm/concert/18773505",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Alan Walker with TELYKast",
       "date": "2027-01-30",
       "time": "18:00",
@@ -6378,18 +6247,6 @@
       "price": null
     },
     {
-      "name": "Trey Hensley with Pinecone",
-      "date": "2027-01-30",
-      "time": "19:30",
-      "venue": "Martin Marietta Center for the Performing Arts - Fletcher Opera Theate",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/trey-hensley-tickets/raleigh-north-carolina-martin-marietta-pac-fletcher-opera-theater-2027-01-30-7-30-pm/concert/18724173",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Pinecone",
       "date": "2027-01-30",
       "time": "19:30",
@@ -6397,6 +6254,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/pinecone-tickets/raleigh-north-carolina-martin-marietta-pac-fletcher-opera-theater-2027-01-30-7-30-pm/concert/19014642",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Trey Hensley with Pinecone",
+      "date": "2027-01-30",
+      "time": "19:30",
+      "venue": "Martin Marietta Center for the Performing Arts - Fletcher Opera Theate",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/trey-hensley-tickets/raleigh-north-carolina-martin-marietta-pac-fletcher-opera-theater-2027-01-30-7-30-pm/concert/18724173",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6462,18 +6331,6 @@
       "price": null
     },
     {
-      "name": "Xscape with Lloyd",
-      "date": "2027-01-30",
-      "time": "20:00",
-      "venue": "Ovens Auditorium",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/xscape-tickets/charlotte-north-carolina-ovens-auditorium-2027-01-30-8-pm/concert/18785596",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Karla Harris",
       "date": "2027-01-30",
       "time": "20:00",
@@ -6481,6 +6338,18 @@
       "city": "Shelby",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/karla-harris-tickets/shelby-north-carolina-don-gibson-theatre-2027-01-30-8-pm/concert/18814557",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Xscape with Lloyd",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "venue": "Ovens Auditorium",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/xscape-tickets/charlotte-north-carolina-ovens-auditorium-2027-01-30-8-pm/concert/18785596",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6594,18 +6463,6 @@
       "price": null
     },
     {
-      "name": "Bedroom Division",
-      "date": "2027-01-31",
-      "time": "20:00",
-      "venue": "The Pinhook",
-      "city": "Durham",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/bedroom-division-tickets/durham-north-carolina-the-pinhook-2027-01-31-8-pm/concert/19040922",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Shakedown Citi",
       "date": "2027-01-31",
       "time": "20:00",
@@ -6613,6 +6470,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/shakedown-citi-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-01-31-8-pm/concert/19031279",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Bedroom Division",
+      "date": "2027-01-31",
+      "time": "20:00",
+      "venue": "The Pinhook",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/bedroom-division-tickets/durham-north-carolina-the-pinhook-2027-01-31-8-pm/concert/19040922",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -6894,18 +6763,6 @@
       "price": null
     },
     {
-      "name": "Xscape with Lloyd",
-      "date": "2027-02-03",
-      "time": "20:00",
-      "venue": "DPAC - Durham Performing Arts Center",
-      "city": "Durham",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/xscape-tickets/durham-north-carolina-dpac-durham-performing-arts-center-2027-02-03-8-pm/concert/18785430",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Airshow (Band)",
       "date": "2027-02-03",
       "time": "20:00",
@@ -6913,6 +6770,18 @@
       "city": "Raleigh",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/airshow-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-02-03-8-pm/concert/19103233",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Xscape with Lloyd",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "venue": "DPAC - Durham Performing Arts Center",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/xscape-tickets/durham-north-carolina-dpac-durham-performing-arts-center-2027-02-03-8-pm/concert/18785430",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -7097,18 +6966,6 @@
       "price": null
     },
     {
-      "name": "Liquid Stranger with Sully, Twopercent, Chozen Dee",
-      "date": "2027-02-04",
-      "time": "19:30",
-      "venue": "The NorVa - Norfolk",
-      "city": "Norfolk",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/liquid-stranger-tickets/norfolk-virginia-the-norva-norfolk-2027-02-04-7-30-pm/concert/18748415",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "The Black Jacket Symphony",
       "date": "2027-02-04",
       "time": "19:30",
@@ -7116,6 +6973,18 @@
       "city": "Norfolk",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/the-black-jacket-symphony-tickets/norfolk-virginia-harrison-opera-house-2027-02-04-7-30-pm/concert/18507472",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Liquid Stranger with Sully, Twopercent, Chozen Dee",
+      "date": "2027-02-04",
+      "time": "19:30",
+      "venue": "The NorVa - Norfolk",
+      "city": "Norfolk",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/liquid-stranger-tickets/norfolk-virginia-the-norva-norfolk-2027-02-04-7-30-pm/concert/18748415",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -7133,13 +7002,13 @@
       "price": null
     },
     {
-      "name": "Johnnyswim",
+      "name": "Snocaps",
       "date": "2027-02-04",
       "time": "20:00",
-      "venue": "Carolina Theatre - Durham",
-      "city": "Durham",
+      "venue": "Cat's Cradle - Carrboro",
+      "city": "Carrboro",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-04-8-pm/concert/18756223",
+      "ticketUrl": "https://seatgeek.com/snocaps-tickets/carrboro-north-carolina-cat-s-cradle-carrboro-2027-02-04-8-pm/concert/18844946",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -7157,13 +7026,13 @@
       "price": null
     },
     {
-      "name": "Snocaps",
+      "name": "Johnnyswim",
       "date": "2027-02-04",
       "time": "20:00",
-      "venue": "Cat's Cradle - Carrboro",
-      "city": "Carrboro",
+      "venue": "Carolina Theatre - Durham",
+      "city": "Durham",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/snocaps-tickets/carrboro-north-carolina-cat-s-cradle-carrboro-2027-02-04-8-pm/concert/18844946",
+      "ticketUrl": "https://seatgeek.com/johnnyswim-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-04-8-pm/concert/18756223",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8069,18 +7938,6 @@
       "price": null
     },
     {
-      "name": "Fantasia with Anthony Hamilton",
-      "date": "2027-02-06",
-      "time": "20:00",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/fantasia-tickets/norfolk-virginia-scope-arena-1-2027-02-06-8-pm/concert/18629319",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Boys Go To Jupiter",
       "date": "2027-02-06",
       "time": "20:00",
@@ -8088,6 +7945,18 @@
       "city": "Norfolk",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/boys-go-to-jupiter-tickets/norfolk-virginia-the-annex-nfk-2027-02-06-8-pm/concert/18833062",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Fantasia with Anthony Hamilton",
+      "date": "2027-02-06",
+      "time": "20:00",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/fantasia-tickets/norfolk-virginia-scope-arena-1-2027-02-06-8-pm/concert/18629319",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8117,13 +7986,13 @@
       "price": null
     },
     {
-      "name": "The Hillbenders",
+      "name": "American Aquarium",
       "date": "2027-02-06",
       "time": "20:00",
-      "venue": "The Rialto - Raleigh",
+      "venue": "Lincoln Theatre Raleigh",
       "city": "Raleigh",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/the-hillbenders-tickets/raleigh-north-carolina-the-rialto-raleigh-2027-02-06-8-pm/concert/18859165",
+      "ticketUrl": "https://seatgeek.com/american-aquarium-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-02-06-8-pm/concert/18842177",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8141,13 +8010,13 @@
       "price": null
     },
     {
-      "name": "American Aquarium",
+      "name": "The Hillbenders",
       "date": "2027-02-06",
       "time": "20:00",
-      "venue": "Lincoln Theatre Raleigh",
+      "venue": "The Rialto - Raleigh",
       "city": "Raleigh",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/american-aquarium-tickets/raleigh-north-carolina-lincoln-theatre-raleigh-2027-02-06-8-pm/concert/18842177",
+      "ticketUrl": "https://seatgeek.com/the-hillbenders-tickets/raleigh-north-carolina-the-rialto-raleigh-2027-02-06-8-pm/concert/18859165",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8165,18 +8034,6 @@
       "price": null
     },
     {
-      "name": "Matt Schuster",
-      "date": "2027-02-06",
-      "time": "19:30",
-      "venue": "The Evening Muse",
-      "city": "Charlotte",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/matt-schuster-tickets/charlotte-north-carolina-the-evening-muse-2027-02-06-7-30-pm/concert/18813359",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Caskets with NERV and True North",
       "date": "2027-02-06",
       "time": "19:30",
@@ -8189,13 +8046,13 @@
       "price": null
     },
     {
-      "name": "Alexandra Kay",
+      "name": "Matt Schuster",
       "date": "2027-02-06",
-      "time": "20:00",
-      "venue": "The Fillmore - Charlotte",
+      "time": "19:30",
+      "venue": "The Evening Muse",
       "city": "Charlotte",
       "state": "NC",
-      "ticketUrl": "https://seatgeek.com/alexandra-kay-tickets/charlotte-north-carolina-the-fillmore-charlotte-2027-02-06-8-pm/concert/18727528",
+      "ticketUrl": "https://seatgeek.com/matt-schuster-tickets/charlotte-north-carolina-the-evening-muse-2027-02-06-7-30-pm/concert/18813359",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8208,6 +8065,18 @@
       "city": "Charlotte",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/penelope-road-tickets/charlotte-north-carolina-neighborhood-theatre-side-room-2027-02-06-8-pm/concert/18727387",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Alexandra Kay",
+      "date": "2027-02-06",
+      "time": "20:00",
+      "venue": "The Fillmore - Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/alexandra-kay-tickets/charlotte-north-carolina-the-fillmore-charlotte-2027-02-06-8-pm/concert/18727528",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8453,6 +8322,18 @@
       "price": null
     },
     {
+      "name": "Find Your Muse Open Mic",
+      "date": "2027-02-08",
+      "time": "19:30",
+      "venue": "The Evening Muse",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/find-your-muse-open-mic-tickets/charlotte-north-carolina-the-evening-muse-2027-02-08-7-30-pm/concert/18813198",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Pony Bradshaw",
       "date": "2027-02-09",
       "time": "20:00:00",
@@ -8484,6 +8365,18 @@
       "city": "Durham",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/hot-freaks-tickets/durham-north-carolina-stanczyks-music-bar-2027-02-09-7-pm/concert/18859802",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Soda City Brass Band",
+      "date": "2027-02-09",
+      "time": "19:00",
+      "venue": "Middle C Jazz",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/soda-city-brass-band-tickets/charlotte-north-carolina-middle-c-jazz-2027-02-09-7-pm/concert/19005535",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8621,6 +8514,30 @@
       "price": null
     },
     {
+      "name": "Kendall Street Company",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "The Pour House Music Hall",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/kendall-street-company-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-02-11-8-pm/concert/18906879",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "The Back Alley",
+      "date": "2027-02-11",
+      "time": "20:00",
+      "venue": "Cat's Cradle - Back Room",
+      "city": "Carrboro",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/the-back-alley-tickets/carrboro-north-carolina-cat-s-cradle-back-room-1-2027-02-11-8-pm/concert/18859364",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Kameron Marlowe",
       "date": "2027-02-11",
       "time": "20:00",
@@ -8664,30 +8581,6 @@
       "city": "Durham",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/lyle-lovett-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-11-8-pm/concert/18756221",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Kendall Street Company",
-      "date": "2027-02-11",
-      "time": "20:00",
-      "venue": "The Pour House Music Hall",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/kendall-street-company-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-02-11-8-pm/concert/18906879",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "The Back Alley",
-      "date": "2027-02-11",
-      "time": "20:00",
-      "venue": "Cat's Cradle - Back Room",
-      "city": "Carrboro",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/the-back-alley-tickets/carrboro-north-carolina-cat-s-cradle-back-room-1-2027-02-11-8-pm/concert/18859364",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -8885,18 +8778,6 @@
       "price": null
     },
     {
-      "name": "Kameron Marlowe",
-      "date": "2027-02-12",
-      "time": "19:00",
-      "venue": "The Ritz - Raleigh",
-      "city": "Raleigh",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-12-7-pm/concert/18672398",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Nathan Chester",
       "date": "2027-02-12",
       "time": "19:00",
@@ -8904,6 +8785,18 @@
       "city": "Garner",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/nathan-chester-tickets/garner-north-carolina-garner-performing-arts-center-2027-02-12-7-pm/concert/18852103",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Kameron Marlowe",
+      "date": "2027-02-12",
+      "time": "19:00",
+      "venue": "The Ritz - Raleigh",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/kameron-marlowe-tickets/raleigh-north-carolina-the-ritz-raleigh-2027-02-12-7-pm/concert/18672398",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -9317,6 +9210,30 @@
       "price": null
     },
     {
+      "name": "Youth Fountain",
+      "date": "2027-02-16",
+      "time": "19:30",
+      "venue": "Kings - CIL - Raleigh",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/youth-fountain-tickets/raleigh-north-carolina-kings-6-2027-02-16-7-30-pm/concert/18846424",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Robert Cray",
+      "date": "2027-02-16",
+      "time": "20:00",
+      "venue": "Carolina Theatre - Durham",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/robert-cray-tickets/durham-north-carolina-carolina-theatre-durham-2027-02-16-8-pm/concert/18756222",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Nervosa",
       "date": "2027-02-17",
       "time": "18:00:00",
@@ -9372,6 +9289,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/marc-broussard-tickets/richmond-virginia-the-tin-pan-2027-02-17-8-pm/concert/19139298",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Raynes",
+      "date": "2027-02-17",
+      "time": "20:00",
+      "venue": "The Pour House Music Hall",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/raynes-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-02-17-8-pm/concert/18805289",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -9516,6 +9445,30 @@
       "city": "Roanoke",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/49-winchester-tickets/roanoke-virginia-the-exchange-roanoke-2027-02-18-8-pm/concert/18728852",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Gabriel Kahane",
+      "date": "2027-02-18",
+      "time": "19:30",
+      "venue": "Motorco Music Hall",
+      "city": "Durham",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/gabriel-kahane-tickets/durham-north-carolina-motorco-music-hall-2027-02-18-7-30-pm/concert/19134141",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Greg Koch",
+      "date": "2027-02-18",
+      "time": "20:00",
+      "venue": "The Pour House Music Hall",
+      "city": "Raleigh",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/greg-koch-tickets/raleigh-north-carolina-the-pour-house-music-hall-2027-02-18-8-pm/concert/18906876",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -10145,18 +10098,6 @@
       "price": null
     },
     {
-      "name": "Punch Brothers with Jeff Tweedy",
-      "date": "2027-02-20",
-      "time": "20:00",
-      "venue": "Harrah's Cherokee Center - Asheville",
-      "city": "Asheville",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/punch-brothers-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-20-8-pm/concert/18756290",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "The Broken Hearts - Tom Petty Tribute (18+ Event)",
       "date": "2027-02-20",
       "time": "20:00",
@@ -10164,6 +10105,18 @@
       "city": "Asheville",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/the-broken-hearts-tom-petty-tribute-tickets/asheville-north-carolina-the-orange-peel-2027-02-20-8-pm/concert/18791834",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Punch Brothers with Jeff Tweedy",
+      "date": "2027-02-20",
+      "time": "20:00",
+      "venue": "Harrah's Cherokee Center - Asheville",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/punch-brothers-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-20-8-pm/concert/18756290",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -10262,7 +10215,7 @@
       "ticketUrl": "https://www.ticketweb.com/event/country-superstar-pam-tillis-the-premier-tickets/15108913",
       "source": "ticketmaster",
       "genre": "Country",
-      "price": "$40+"
+      "price": "$45+"
     },
     {
       "name": "The Good Old Days Start Now",
@@ -10577,18 +10530,6 @@
       "price": null
     },
     {
-      "name": "The Steepwater Band",
-      "date": "2027-02-24",
-      "time": "20:00",
-      "venue": "The Tin Pan",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/the-steepwater-band-tickets/richmond-virginia-the-tin-pan-2027-02-24-8-pm/concert/19129177",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Comeback Kid",
       "date": "2027-02-24",
       "time": "20:00",
@@ -10596,6 +10537,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/comeback-kid-tickets/richmond-virginia-the-broadberry-richmond-2027-02-24-8-pm/concert/19095037",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "The Steepwater Band",
+      "date": "2027-02-24",
+      "time": "20:00",
+      "venue": "The Tin Pan",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/the-steepwater-band-tickets/richmond-virginia-the-tin-pan-2027-02-24-8-pm/concert/19129177",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11009,6 +10962,18 @@
       "price": null
     },
     {
+      "name": "Otis Gibbs",
+      "date": "2027-02-26",
+      "time": "20:00",
+      "venue": "The Spot on Kirk",
+      "city": "Roanoke",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/otis-gibbs-tickets/roanoke-virginia-the-spot-on-kirk-2027-02-26-8-pm/concert/19095612",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
       "name": "Sicard Hollow",
       "date": "2027-02-26",
       "time": "20:00",
@@ -11028,18 +10993,6 @@
       "city": "Rocky Mount",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/jump-van-halen-experience-tickets/rocky-mount-virginia-harvester-performance-center-2027-02-26-8-pm/concert/19005723",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "Otis Gibbs",
-      "date": "2027-02-26",
-      "time": "20:00",
-      "venue": "The Spot on Kirk",
-      "city": "Roanoke",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/otis-gibbs-tickets/roanoke-virginia-the-spot-on-kirk-2027-02-26-8-pm/concert/19095612",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11285,18 +11238,6 @@
       "price": null
     },
     {
-      "name": "Cory Branan",
-      "date": "2027-02-27",
-      "time": "19:30",
-      "venue": "Capital Ale House",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/cory-branan-tickets/richmond-virginia-capital-ale-house-2027-02-27-7-30-pm/concert/19133812",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Artimus Pyle Band",
       "date": "2027-02-27",
       "time": "19:30",
@@ -11304,6 +11245,18 @@
       "city": "Hopewell",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/the-artimus-pyle-band-tribute-to-lynyrd-skynyrd-tickets/hopewell-virginia-the-beacon-theatre-hopewell-2027-02-27-7-30-pm/concert/19049347",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Cory Branan",
+      "date": "2027-02-27",
+      "time": "19:30",
+      "venue": "Capital Ale House",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/cory-branan-tickets/richmond-virginia-capital-ale-house-2027-02-27-7-30-pm/concert/19133812",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11321,18 +11274,6 @@
       "price": null
     },
     {
-      "name": "Big Lick Conspiracy",
-      "date": "2027-02-27",
-      "time": "20:00",
-      "venue": "The Spot on Kirk",
-      "city": "Roanoke",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/big-lick-conspiracy-tickets/roanoke-virginia-the-spot-on-kirk-2027-02-27-8-pm/concert/19101184",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Bayonne",
       "date": "2027-02-27",
       "time": "20:00",
@@ -11345,13 +11286,13 @@
       "price": null
     },
     {
-      "name": "The Dose",
+      "name": "Big Lick Conspiracy",
       "date": "2027-02-27",
       "time": "20:00",
-      "venue": "Third Room LLC",
-      "city": "Asheville",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/the-dose-tickets/asheville-north-carolina-third-room-llc-2027-02-27-8-pm/concert/18834758",
+      "venue": "The Spot on Kirk",
+      "city": "Roanoke",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/big-lick-conspiracy-tickets/roanoke-virginia-the-spot-on-kirk-2027-02-27-8-pm/concert/19101184",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11364,6 +11305,18 @@
       "city": "Asheville",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/dan-and-peggy-reeder-tickets/asheville-north-carolina-the-orange-peel-2027-02-27-8-pm/concert/18659575",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "The Dose",
+      "date": "2027-02-27",
+      "time": "20:00",
+      "venue": "Third Room LLC",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/the-dose-tickets/asheville-north-carolina-third-room-llc-2027-02-27-8-pm/concert/18834758",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -11453,18 +11406,6 @@
       "price": "$30+"
     },
     {
-      "name": "Little Stranger with Shwayze",
-      "date": "2027-02-28",
-      "time": "20:00",
-      "venue": "The Broadberry - Richmond",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/little-stranger-tickets/richmond-virginia-the-broadberry-richmond-2027-02-28-8-pm/concert/18694090",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Bianca Del Rio",
       "date": "2027-02-28",
       "time": "20:00",
@@ -11472,6 +11413,18 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/bianca-del-rio-tickets/richmond-virginia-carpenter-theatre-at-dominion-energy-center-2027-02-28-8-pm/concert/18724873",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Little Stranger with Shwayze",
+      "date": "2027-02-28",
+      "time": "20:00",
+      "venue": "The Broadberry - Richmond",
+      "city": "Richmond",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/little-stranger-tickets/richmond-virginia-the-broadberry-richmond-2027-02-28-8-pm/concert/18694090",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -12712,18 +12665,6 @@
       "price": null
     },
     {
-      "name": "Samantha Fish with Simo",
-      "date": "2027-03-11",
-      "time": "20:00",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/samantha-fish-tickets/virginia-beach-virginia-elevation-27-2027-03-11-8-pm/concert/19086030",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "Romeo & Juliet - Film In Concert",
       "date": "2027-03-11",
       "time": "20:00",
@@ -12731,6 +12672,18 @@
       "city": "Virginia Beach",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/romeo-and-juliet-film-in-concert-tickets/virginia-beach-virginia-the-dome-13-2027-03-11-8-pm/music-festival/19006871",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Samantha Fish with Simo",
+      "date": "2027-03-11",
+      "time": "20:00",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "ticketUrl": "https://seatgeek.com/samantha-fish-tickets/virginia-beach-virginia-elevation-27-2027-03-11-8-pm/concert/19086030",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -13031,7 +12984,7 @@
       "city": "Richmond",
       "state": "VA",
       "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Eea",
-      "source": "ticketmaster, seatgeek",
+      "source": "ticketmaster",
       "genre": "Other",
       "price": null
     },
@@ -13199,18 +13152,6 @@
       "city": "Louisa",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/doobie-others-doobie-brothers-tribute-tickets/louisa-virginia-louisa-arts-center-2027-03-13-7-pm/concert/18868876",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
-      "name": "The Rock Orchestra by Candlelight",
-      "date": "2027-03-13",
-      "time": "19:30",
-      "venue": "Altria Theater",
-      "city": "Richmond",
-      "state": "VA",
-      "ticketUrl": "https://seatgeek.com/the-rock-orchestra-by-candlelight-tickets/richmond-virginia-altria-theater-2027-03-13-7-30-pm/concert/18541284",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -14524,18 +14465,6 @@
       "price": null
     },
     {
-      "name": "Lime Garden",
-      "date": "2027-03-27",
-      "time": "20:00",
-      "venue": "Revival - Asheville",
-      "city": "Asheville",
-      "state": "NC",
-      "ticketUrl": "https://seatgeek.com/lime-garden-tickets/asheville-north-carolina-revival-asheville-2027-03-27-8-pm/concert/19096430",
-      "source": "seatgeek",
-      "genre": "concert",
-      "price": null
-    },
-    {
       "name": "DJ Shadow",
       "date": "2027-03-27",
       "time": "20:00",
@@ -14543,6 +14472,18 @@
       "city": "Asheville",
       "state": "NC",
       "ticketUrl": "https://seatgeek.com/dj-shadow-tickets/asheville-north-carolina-the-orange-peel-2027-03-27-8-pm/concert/18791822",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Lime Garden",
+      "date": "2027-03-27",
+      "time": "20:00",
+      "venue": "Revival - Asheville",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/lime-garden-tickets/asheville-north-carolina-revival-asheville-2027-03-27-8-pm/concert/19096430",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
@@ -14699,6 +14640,66 @@
       "city": "Norfolk",
       "state": "VA",
       "ticketUrl": "https://seatgeek.com/the-interrupters-tickets/norfolk-virginia-the-norva-norfolk-2027-03-31-7-pm/concert/18613760",
+      "source": "seatgeek",
+      "genre": "concert",
+      "price": null
+    },
+    {
+      "name": "Three Dog Night",
+      "date": "2027-04-01",
+      "time": "19:00:00",
+      "venue": "Hard Rock Live Bristol",
+      "city": "Bristol",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/three-dog-night-bristol-virginia-04-01-2027/event/1B00656DDDC87E31",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "BandHouse Gigs Tribute to Van Morrison",
+      "date": "2027-04-01",
+      "time": "19:30:00",
+      "venue": "The Barns at Wolf Trap",
+      "city": "Vienna",
+      "state": "VA",
+      "ticketUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAeFOK",
+      "source": "ticketmaster",
+      "genre": "Other",
+      "price": null
+    },
+    {
+      "name": "MercyMe, Ben Fuller, Peter Burton",
+      "date": "2027-04-01",
+      "time": "19:00:00",
+      "venue": "Crown Coliseum",
+      "city": "Fayetteville",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-fayetteville-north-carolina-04-01-2027/event/2D00654BF1555CAB",
+      "source": "ticketmaster",
+      "genre": "Rock",
+      "price": null
+    },
+    {
+      "name": "Emily Ann Roberts: The Thread Tour",
+      "date": "2027-04-01",
+      "time": "20:00:00",
+      "venue": "The Fillmore Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "ticketUrl": "https://www.ticketmaster.com/emily-ann-roberts-the-thread-tour-charlotte-north-carolina-04-01-2027/event/2D00654FE898CEE6",
+      "source": "ticketmaster",
+      "genre": "Country",
+      "price": null
+    },
+    {
+      "name": "Dogs In A Pile",
+      "date": "2027-04-01",
+      "time": "20:00",
+      "venue": "Eulogy - Asheville",
+      "city": "Asheville",
+      "state": "NC",
+      "ticketUrl": "https://seatgeek.com/dogs-in-a-pile-tickets/asheville-north-carolina-eulogy-asheville-2027-04-01-8-pm/concert/18976230",
       "source": "seatgeek",
       "genre": "concert",
       "price": null
